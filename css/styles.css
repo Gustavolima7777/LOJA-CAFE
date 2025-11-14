@@ -1,0 +1,297 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 22px;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f0f11;
+  color: #e6e6e7;
+}
+
+#root {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 26px 80px;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(18, 18, 19, 0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid #2b2b2e;
+  margin: -40px -26px 40px;
+  padding: 26px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-header__title {
+  font-size: 32px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.app-header__cart-btn {
+  padding: 16px 28px;
+  border-radius: 999px;
+  border: 2px solid #1e90ff;
+  background: #005eff;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  transition: .2s;
+}
+
+.app-header__cart-btn:hover {
+  background: #1e90ff;
+  border-color: #3aa4ff;
+}
+
+.app-header__cart-count {
+  min-width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #111111;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-title {
+  font-size: 42px;
+  font-weight: 800;
+  text-align: center;
+  margin: 18px 0 42px;
+  color: #ffffff;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 42px;
+}
+
+.coffee-card {
+  background: #18181a;
+  border-radius: 30px;
+  padding: 32px;
+  box-shadow: 0 20px 48px rgba(0,0,0,0.55);
+  border: 1px solid #2a2a2d;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: .2s ease;
+}
+
+.coffee-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 26px 58px rgba(0,0,0,0.65);
+}
+
+.coffee-card__image {
+  width: 100%;
+  height: 330px;
+  border-radius: 28px;
+  object-fit: cover;
+}
+
+.coffee-card__title {
+  font-size: 28px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.coffee-card__description {
+  font-size: 22px;
+  text-align: center;
+  color: #ccccd1;
+}
+
+.coffee-card__ingredients {
+  font-size: 18px;
+  text-align: center;
+  color: #9a9aa2;
+}
+
+.coffee-card__price {
+  font-size: 28px;
+  text-align: center;
+  font-weight: 800;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 20px 26px;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .15s ease;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #1e90ff, #005eff);
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgba(30, 144, 255, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, #3ba4ff, #1a6dff);
+  box-shadow: 0 16px 34px rgba(80, 160, 255, 0.45);
+}
+
+.btn-primary:active {
+  transform: scale(0.96);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.cart-page {
+  margin-top: 20px;
+}
+
+.cart-list {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.cart-item {
+  background: #18181a;
+  border-radius: 24px;
+  padding: 28px 32px;
+  border: 1px solid #2e2e33;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-item__info {
+  font-size: 26px;
+}
+
+.cart-item__controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-item__qty-btn {
+  width: 40px;
+  height: 40px;
+  font-size: 26px;
+  border-radius: 999px;
+  border: 2px solid #1e90ff;
+  background: #ffffff;
+  color: #005eff;
+  cursor: pointer;
+}
+
+.cart-item__qty-btn:hover {
+  background: #e8f3ff;
+}
+
+.cart-item__remove {
+  font-size: 20px;
+  padding: 8px 16px;
+  border-radius: 14px;
+  border: 1px solid #ff8787;
+  background: #3a0000;
+  color: #ffb3b3;
+}
+
+.cart-total {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.checkout-page {
+  margin-top: 20px;
+}
+
+.checkout-summary {
+  background: #18181a;
+  border-radius: 26px;
+  padding: 28px 36px;
+  border: 1px solid #2e2e33;
+  margin-bottom: 40px;
+}
+
+.checkout-summary h3 {
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.checkout-summary p {
+  font-size: 22px;
+  color: #ccccd1;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.form-label {
+  font-size: 22px;
+  color: #d0d0d2;
+}
+
+.form-input,
+.form-select {
+  padding: 20px 22px;
+  border-radius: 18px;
+  border: 1px solid #3b3b40;
+  font-size: 22px;
+  background: #121214;
+  color: #ffffff;
+}
+
+.alert-success {
+  background: #15321a;
+  border-radius: 26px;
+  padding: 22px;
+  border: 1px solid #2d5c32;
+  font-size: 22px;
+  color: #b0ffba;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 20px;
+  }
+
+  #root {
+    padding: 26px 14px 40px;
+  }
+
+  .coffee-card__image {
+    height: 240px;
+  }
+}
